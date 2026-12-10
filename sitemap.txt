@@ -1685,6 +1685,7 @@ https://saibanwatch.github.io/cases/official-97371-detail4.html
 https://saibanwatch.github.io/cases/official-97372-detail4.html
 https://saibanwatch.github.io/cases/official-97374-detail8.html
 https://saibanwatch.github.io/cases/official-97420-detail8.html
+https://saibanwatch.github.io/cases/official-97464-detail8.html
 https://saibanwatch.github.io/cases/official-97477-detail7.html
 https://saibanwatch.github.io/cases/official-97478-detail7.html
 https://saibanwatch.github.io/cases/official-97479-detail4.html
@@ -1692,6 +1693,9 @@ https://saibanwatch.github.io/cases/official-97482-detail2.html
 https://saibanwatch.github.io/cases/official-97483-detail2.html
 https://saibanwatch.github.io/cases/official-97484-detail4.html
 https://saibanwatch.github.io/cases/official-97601-detail8.html
+https://saibanwatch.github.io/cases/official-97608-detail8.html
+https://saibanwatch.github.io/cases/official-97609-detail4.html
+https://saibanwatch.github.io/cases/official-97610-detail8.html
 https://saibanwatch.github.io/cases/official-ip-2025-gyoke-10088-20260909.html
 https://saibanwatch.github.io/cases/official-sc-2024-gyotsu-193-gyohi-230-20261014.html
 https://saibanwatch.github.io/cases/official-sc-2024-ju-2078-20261009.html
@@ -3688,8 +3692,8 @@ https://saibanwatch.github.io/courts/court-63a3d339d232.html
 https://saibanwatch.github.io/courts/court-9e4d790216bc.html
 https://saibanwatch.github.io/courts/court-6599644eb6f0.html
 https://saibanwatch.github.io/courts/court-76ccdd5e6b94.html
-https://saibanwatch.github.io/courts/court-f00fe9cb809b.html
 https://saibanwatch.github.io/courts/court-f155da17779a.html
+https://saibanwatch.github.io/courts/court-f00fe9cb809b.html
 https://saibanwatch.github.io/courts/court-357e61a89f22.html
 https://saibanwatch.github.io/courts/court-d80fe0305ab8.html
 https://saibanwatch.github.io/courts/court-c4f8adefdcf9.html
